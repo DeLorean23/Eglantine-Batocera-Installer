@@ -750,7 +750,10 @@ cat > "$ES_CFG" <<'XML'
 <systemList>
   <system>
     <name>switch2</name>
-    <fullname>Switch 2</fullname>
+    <fullname>Nintendo Switch 2</fullname>
+    <manufacturer>Nintendo</manufacturer>
+    <release>2025</release>
+    <hardware>console</hardware>
     <path>/userdata/roms/switch2</path>
     <extension>.s2 .S2 .nsp .NSP .nsz .NSZ .nup .NUP .xci .XCI .xcz .XCZ .nca .NCA .nro .NRO .nso .NSO .kip .KIP</extension>
     <command>/userdata/system/eglantine/launch.sh "%ROM_RAW%"</command>
